@@ -18,6 +18,7 @@ struct SettingsView: View {
     @AppStorage(SettingsKey.hideWhenPaused) private var hideWhenPaused = false
     @AppStorage(SettingsKey.peekOnTrackChange) private var peekOnTrackChange = true
     @AppStorage(SettingsKey.screens) private var screens = ScreenChoice.builtIn
+    @State private var showsLicenses = false
 
     var body: some View {
         Form {
@@ -52,6 +53,8 @@ struct SettingsView: View {
             Section {
                 LabeledContent("Version", value: model.version)
                 Link("Datenschutz", destination: URL(string: "https://iamginsley.github.io/smoll-notch/datenschutz")!)
+                Button("Open-Source-Lizenzen") { showsLicenses = true }
+                    .buttonStyle(.link)
             } footer: {
                 Text("Smoll Notch liest nur, was dein Mac unter „Läuft gerade“ anzeigt. Nichts verlässt deinen Mac.")
                     .foregroundStyle(.secondary)
@@ -61,6 +64,7 @@ struct SettingsView: View {
         .frame(width: 420)
         .fixedSize(horizontal: false, vertical: true)
         .onAppear(perform: model.refresh)
+        .sheet(isPresented: $showsLicenses) { LicensesView() }
     }
 }
 

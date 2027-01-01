@@ -28,6 +28,7 @@
 		6599E9EA149927F09E302037 /* stream.m in Sources */ = {isa = PBXBuildFile; fileRef = 5321EBA4DF0011B028F57C70 /* stream.m */; };
 		65B7CDD0000015D631AEC1A4 /* SmollNotchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82A5084D58836FE5F3520C28 /* SmollNotchApp.swift */; };
 		66ED5574679791AF46432BE6 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0BE8573048AF07C68AE88693 /* SettingsViewModel.swift */; };
+		69E1DB8D60805BF8FBCC5154 /* LicensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFD3A83A24E791A4FB9943DE /* LicensesView.swift */; };
 		6C3A75C5AEDF38B92FB10714 /* helpers.h in Headers */ = {isa = PBXBuildFile; fileRef = D1D83F278B495C7AD81B1104 /* helpers.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		701730B8C88E2943000B6218 /* env.h in Headers */ = {isa = PBXBuildFile; fileRef = AE33772E94B9A3046274ED78 /* env.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		71F9357649F8014357F1BB13 /* helpers.m in Sources */ = {isa = PBXBuildFile; fileRef = 61B8AFD5A02C6815ACCC4271 /* helpers.m */; };
@@ -40,6 +41,7 @@
 		88991D2FB3CF89ECC4A0C5D0 /* NowPlaying.swift in Sources */ = {isa = PBXBuildFile; fileRef = D930D93E12CBF6B4FD8CB637 /* NowPlaying.swift */; };
 		8CC3A46600B3CF49F8FA2C27 /* NotchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F801504216EF85A1173BA047 /* NotchViewModel.swift */; };
 		8F9928E7CFA91E38FBB204F2 /* now_playing.h in Headers */ = {isa = PBXBuildFile; fileRef = 12E1794DFF2B9B7E4263E55F /* now_playing.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		93517BE1195FD9934C2C7F52 /* Lizenzen.txt in Resources */ = {isa = PBXBuildFile; fileRef = D5F2A09CEF3F8AFC4A91AB82 /* Lizenzen.txt */; };
 		9A4C2778BC0E06266025171B /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = E3FE95F920CBE4FD6EBFAD49 /* AppIcon.icon */; };
 		9A7A11EAEFEDA3440C857278 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 0DB4A4C5462656446749B724 /* PrivacyInfo.xcprivacy */; };
 		A289E5538AD6FA5F4798FCD3 /* keys.h in Headers */ = {isa = PBXBuildFile; fileRef = 50288650E87F285F92BE49DB /* keys.h */; settings = {ATTRIBUTES = (Public, ); }; };
@@ -137,9 +139,11 @@
 		C42E5FD8169EAD8B4E7C1FBC /* Debounce.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = Debounce.h; sourceTree = "<group>"; };
 		C503A2DB9CAAD0829AFFA9B9 /* mediaremote-adapter.pl */ = {isa = PBXFileReference; lastKnownFileType = text.script.perl; path = "mediaremote-adapter.pl"; sourceTree = "<group>"; };
 		C9F4051AEFAD7F1E708098DD /* SmollNotch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SmollNotch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CFD3A83A24E791A4FB9943DE /* LicensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicensesView.swift; sourceTree = "<group>"; };
 		D1AB1085A3BB4B6FA84461F7 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
 		D1D83F278B495C7AD81B1104 /* helpers.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = helpers.h; sourceTree = "<group>"; };
 		D54D6B9EE18AE94F59D67958 /* MediaRemote.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MediaRemote.h; sourceTree = "<group>"; };
+		D5F2A09CEF3F8AFC4A91AB82 /* Lizenzen.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Lizenzen.txt; sourceTree = "<group>"; };
 		D894411332352312EDF20229 /* NotchWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotchWindowController.swift; sourceTree = "<group>"; };
 		D930D93E12CBF6B4FD8CB637 /* NowPlaying.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NowPlaying.swift; sourceTree = "<group>"; };
 		D94FFBCF4684C905BD6E30C6 /* seek.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = seek.m; sourceTree = "<group>"; };
@@ -178,6 +182,7 @@
 		1C09512081EE1BA9D7008133 /* Settings */ = {
 			isa = PBXGroup;
 			children = (
+				CFD3A83A24E791A4FB9943DE /* LicensesView.swift */,
 				925383F3E5A3FAF292160A97 /* ScreenChoice.swift */,
 				926281A4DC05298B0797827F /* SettingsView.swift */,
 				0BE8573048AF07C68AE88693 /* SettingsViewModel.swift */,
@@ -337,6 +342,7 @@
 				E3FE95F920CBE4FD6EBFAD49 /* AppIcon.icon */,
 				42E1F18D7753C30226B41026 /* Assets.xcassets */,
 				58959B38E6450F892FDDAAFE /* Info.plist */,
+				D5F2A09CEF3F8AFC4A91AB82 /* Lizenzen.txt */,
 				0DB4A4C5462656446749B724 /* PrivacyInfo.xcprivacy */,
 				FCDF5FF15D1DFF5F5C0B6600 /* SmollNotch.entitlements */,
 			);
@@ -542,6 +548,7 @@
 			files = (
 				9A4C2778BC0E06266025171B /* AppIcon.icon in Resources */,
 				EE295DA533B64A9C7C395531 /* Assets.xcassets in Resources */,
+				93517BE1195FD9934C2C7F52 /* Lizenzen.txt in Resources */,
 				9A7A11EAEFEDA3440C857278 /* PrivacyInfo.xcprivacy in Resources */,
 				168C92635CDA4A11FC1CC43B /* mediaremote-adapter.pl in Resources */,
 			);
@@ -590,6 +597,7 @@
 				4313C337383765A863429DA3 /* DemoNowPlayingSource.swift in Sources */,
 				5A69D08C489C1ED69DF47C09 /* FavoriteService.swift in Sources */,
 				F2A7E001FD222C6F6E40F35B /* IslandGestures.swift in Sources */,
+				69E1DB8D60805BF8FBCC5154 /* LicensesView.swift in Sources */,
 				49F68B2260B45E6A0C1A0633 /* NotchIsland.swift in Sources */,
 				18A68864CD9EBC3B1C410AE4 /* NotchLayout.swift in Sources */,
 				239DB53A537DF60FCFADE6AD /* NotchShape.swift in Sources */,
